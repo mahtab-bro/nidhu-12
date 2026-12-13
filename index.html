@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffc2e0">
+<meta name="description" content="A little pink birthday surprise from a big brother to his little angel.">
+<title>Happy Birthday, Babuuu Pakhiiii!</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Pacifico&family=Hind+Siliguri:wght@400;600;700&family=Amiri:wght@400;700&display=swap');
+:root{--hot:#d1137c;--bub:#ff8fc8;--blush:#ffe1f0;--cream:#fff6fb;--lilac:#d9c2ff;--butter:#fff0b3;--berry:#5e1744}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--berry);font-family:'Fredoka','Hind Siliguri',sans-serif;line-height:1.7;overflow-x:hidden;background:radial-gradient(circle at 20% 10%,#fff 0 2px,transparent 3px) 0 0/46px 46px,linear-gradient(180deg,#ffc2e0,#ffe1f0 45%,#ffd0ea)}
+h1,h2,h3,p{margin-top:0}
+h1,h2{font-family:'Pacifico','Hind Siliguri',cursive;font-weight:400;color:var(--hot);line-height:1.15}
+h1{font-size:clamp(2.8rem,11vw,6rem);margin:10px 0 14px;text-shadow:3px 3px 0 #fff}
+h2{font-size:clamp(2rem,6vw,3.2rem)}
+.bn{font-family:'Hind Siliguri',sans-serif;font-weight:700;color:var(--hot)}
+section{position:relative;z-index:1;max-width:1000px;margin:auto;padding:80px 22px}
+.center{text-align:center}
+.btn{border:3px solid #fff;background:var(--hot);color:#fff;padding:15px 30px;border-radius:999px;font:600 1.05rem 'Fredoka',sans-serif;cursor:pointer;box-shadow:0 6px 0 #9c0c5c;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(2px);box-shadow:0 4px 0 #9c0c5c}
+.btn:focus-visible,#music:focus-visible{outline:3px solid var(--berry);outline-offset:3px}
+.btn.alt{background:#fff;color:var(--hot);box-shadow:0 6px 0 #f3a6d0}
+#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40}
+.float{position:absolute;pointer-events:none;color:#fff;animation:bob 4s ease-in-out infinite alternate;text-shadow:0 0 10px #ff8fc8}
+@keyframes bob{to{transform:translateY(-14px) rotate(10deg)}}
+.intro{min-height:100svh;display:grid;place-items:center;text-align:center;padding:40px 22px;position:relative;overflow:hidden;max-width:none}
+.intro-inner{position:relative;z-index:2;max-width:640px}
+.intro p{font-size:1.15rem}
+.sticker{display:inline-block;background:#fff;color:var(--hot);font-weight:600;padding:8px 22px;border-radius:999px;transform:rotate(-4deg);border:3px dashed var(--bub)}
+.hero{text-align:center}
+.hero p{max-width:520px;margin:0 auto 18px;font-size:1.1rem}
+.badge{display:inline-block;margin-top:10px;padding:14px 30px;border-radius:30px;background:var(--hot);color:#fff;font:600 1.2rem 'Fredoka';transform:rotate(3deg);box-shadow:6px 6px 0 var(--bub)}
+.letter{max-width:760px;margin:30px auto 0;background:#fff;border-radius:26px;padding:clamp(24px,5vw,54px);border:3px solid var(--bub);box-shadow:8px 8px 0 var(--lilac);position:relative;background-image:repeating-linear-gradient(transparent 0 33px,#ffe1f0 33px 34px)}
+.letter:before{content:"🎀";position:absolute;top:-24px;left:50%;transform:translateX(-50%);font-size:2.6rem}
+.letter .to{font-family:'Pacifico';color:var(--hot);font-size:1.8rem;margin-bottom:10px}
+.letter p{font-size:1.08rem;line-height:34px;margin-bottom:16px}
+.sign{text-align:right;font-family:'Pacifico';color:var(--hot);font-size:1.5rem;line-height:1.5;margin-top:22px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.card{padding:28px 24px;border-radius:28px;border:3px solid #fff;box-shadow:0 8px 0 rgba(209,19,124,.18)}
+.card:nth-child(1){background:var(--blush);transform:rotate(-2deg)}
+.card:nth-child(2){background:var(--lilac);transform:rotate(1.5deg)}
+.card:nth-child(3){background:var(--butter);transform:rotate(-1deg)}
+.card h3{font-size:1.4rem;color:var(--hot);margin-bottom:6px}
+.card p{margin:0;font-size:1rem}
+.bears{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:760px;margin:36px auto 0}
+.pic{background:#fff;border-radius:28px;border:3px solid var(--bub);padding:18px 14px 12px;text-align:center;box-shadow:6px 6px 0 var(--lilac)}
+.pic svg{width:100%;max-width:300px;height:auto;animation:bob 4s ease-in-out infinite alternate}
+.pic p{margin:6px 0 0;font-weight:500}
+.duas{display:grid;gap:22px;max-width:760px;margin:36px auto 0}
+.dua{background:#fff;border-radius:28px;border:3px solid var(--bub);padding:28px 24px;text-align:center;box-shadow:6px 6px 0 var(--lilac)}
+.dua .ar{font-family:'Amiri',serif;font-size:1.8rem;line-height:2.2;color:var(--berry);margin-bottom:6px}
+.dua .tr{font-style:italic;font-size:.95rem;margin-bottom:6px}
+.dua p{margin-bottom:8px}
+.dua .tag{display:inline-block;background:var(--blush);color:var(--hot);font-weight:600;border-radius:999px;padding:4px 16px;margin-bottom:10px;font-size:.95rem}
+.final{text-align:center;padding-bottom:110px}
+.final h2{max-width:720px;margin:14px auto}
+.final p{max-width:520px;margin:0 auto 20px}
+footer{text-align:center;padding:24px 20px 34px;font-size:.9rem;position:relative;z-index:1}
+#music{position:fixed;right:16px;bottom:16px;z-index:30;border:3px solid #fff;border-radius:999px;padding:10px 16px;background:var(--hot);color:#fff;font:500 .9rem 'Fredoka';cursor:pointer;box-shadow:0 4px 0 #9c0c5c}
+#toast{position:fixed;left:16px;right:16px;bottom:74px;z-index:31;text-align:center;pointer-events:none;color:var(--berry);font-weight:600;text-shadow:0 0 8px #fff,0 0 8px #fff}
+.hidden{display:none!important}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}
+.reveal.visible{opacity:1;transform:none}
+@media(max-width:760px){section{padding:60px 18px}.cards,.bears{grid-template-columns:1fr}.card{transform:none!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<button id="music" aria-label="Toggle music">♫ Play music</button><div id="toast" aria-live="polite"></div>
+
+<section class="intro" id="welcome">
+  <div class="intro-inner">
+    <span class="sticker">A surprise from your big brother</span>
+    <div class="bn" style="font-size:2rem;margin-top:22px">শুভ জন্মদিন</div>
+    <h1>Babuuu<br>Pakhiiii</h1>
+    <p>I made a little pink corner of the internet, just for my little angel.</p>
+    <button class="btn" id="openBtn">Open your surprise 🎀</button>
+  </div>
+</section>
+
+<main id="experience" class="hidden">
+  <section class="hero reveal">
+    <span class="sticker">Birthday girl!</span>
+    <h2 style="margin-top:22px">Happy Birthday,<br>my little angel!</h2>
+    <p>Alhamdulillah for another year of you. Our home is brighter, louder and so much sweeter with you in it.</p>
+    <div class="bn" style="font-size:1.9rem">আমার ছোট্ট পরী ✨</div>
+    <div class="badge">You are so loved 💖</div>
+  </section>
+
+  <section class="reveal" id="letter">
+    <div class="center"><h2>A letter for you</h2></div>
+    <div class="letter">
+      <div class="to">To my little angel,</div>
+      <p>Alhamdulillah for another year of you. My biggest wish is to watch you grow into the best daughter your parents could ask for, the best sister, and a kind, good human being. I pray your future is so bright that it makes you happy and makes Abba and Amma proud, and that you always stay on the path of Deen al-Islam.</p>
+      <p>I want you to promise me that you will never carry any worry on your own. Life can feel overwhelming sometimes, and whenever anything troubles your heart, no matter how big or small, just tell me. Your big brother is always here for you. Even when we aren't in the same room, I am always right near you, ready to listen, support you, and stand by your side through everything. You never have to face anything alone.</p>
+      <div class="sign">Always yours,<br>Your Brother</div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="center"><h2>Things I love about you</h2></div>
+    <div class="cards">
+      <article class="card"><h3>Your smile 😊</h3><p>It lights up the whole room, and it's the first thing I hope to see every day.</p></article>
+      <article class="card"><h3>Your mischief 😜</h3><p>Every prank and every cheeky grin makes our home louder, funnier and warmer.</p></article>
+      <article class="card"><h3>Since day one 👶</h3><p>You were in my lap just after you were born, and I have been your big brother ever since. That will never change.</p></article>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="center"><h2>Big bear, little bear</h2><p>Your big brother always has your back.</p></div>
+    <div class="bears">
+      <div class="pic">
+        <svg viewBox="0 0 300 230" role="img" aria-label="A big bear and a little bear with a pink bow standing together">
+          <g fill="#e9b88c"><circle cx="95" cy="55" r="22"/><circle cx="165" cy="55" r="22"/><ellipse cx="130" cy="150" rx="62" ry="62"/><circle cx="130" cy="95" r="48"/></g>
+          <g fill="#f8dcc0"><circle cx="95" cy="55" r="11"/><circle cx="165" cy="55" r="11"/><ellipse cx="130" cy="108" rx="22" ry="17"/><ellipse cx="130" cy="160" rx="38" ry="40"/></g>
+          <g fill="#4b2a35"><circle cx="114" cy="88" r="5"/><circle cx="146" cy="88" r="5"/><ellipse cx="130" cy="103" rx="7" ry="5"/></g>
+          <path d="M120 113q10 9 20 0" fill="none" stroke="#4b2a35" stroke-width="3" stroke-linecap="round"/>
+          <g fill="#f3b3d4"><circle cx="205" cy="105" r="17"/><circle cx="257" cy="105" r="17"/><ellipse cx="231" cy="180" rx="40" ry="42"/><circle cx="231" cy="130" r="34"/></g>
+          <g fill="#fde3f0"><circle cx="205" cy="105" r="8"/><circle cx="257" cy="105" r="8"/><ellipse cx="231" cy="140" rx="15" ry="12"/><ellipse cx="231" cy="188" rx="25" ry="27"/></g>
+          <g fill="#4b2a35"><circle cx="219" cy="124" r="4"/><circle cx="243" cy="124" r="4"/><ellipse cx="231" cy="136" rx="5" ry="4"/></g>
+          <path d="M223 142q8 7 16 0" fill="none" stroke="#4b2a35" stroke-width="2.5" stroke-linecap="round"/>
+          <g fill="#d1137c"><path d="M231 100l-24-12v24z"/><path d="M231 100l24-12v24z"/><circle cx="231" cy="100" r="6"/></g>
+          <path d="M178 170q22 14 38 0" fill="none" stroke="#e9b88c" stroke-width="12" stroke-linecap="round"/>
+          <g fill="#ffd966"><path d="M40 30l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/><path d="M270 38l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g>
+        </svg>
+        <p>Holding your hand, always.</p>
+      </div>
+      <div class="pic">
+        <svg viewBox="0 0 300 230" role="img" aria-label="A big bear giving a pink flower to a little bear">
+          <g fill="#e9b88c"><circle cx="80" cy="60" r="22"/><circle cx="150" cy="60" r="22"/><ellipse cx="115" cy="155" rx="60" ry="60"/><circle cx="115" cy="100" r="48"/></g>
+          <g fill="#f8dcc0"><circle cx="80" cy="60" r="11"/><circle cx="150" cy="60" r="11"/><ellipse cx="115" cy="113" rx="22" ry="17"/><ellipse cx="115" cy="165" rx="36" ry="38"/></g>
+          <g fill="#4b2a35"><circle cx="99" cy="93" r="5"/><circle cx="131" cy="93" r="5"/><ellipse cx="115" cy="108" rx="7" ry="5"/></g>
+          <path d="M105 118q10 9 20 0" fill="none" stroke="#4b2a35" stroke-width="3" stroke-linecap="round"/>
+          <g fill="#f3b3d4"><circle cx="205" cy="115" r="17"/><circle cx="257" cy="115" r="17"/><ellipse cx="231" cy="188" rx="38" ry="40"/><circle cx="231" cy="140" r="34"/></g>
+          <g fill="#fde3f0"><circle cx="205" cy="115" r="8"/><circle cx="257" cy="115" r="8"/><ellipse cx="231" cy="150" rx="15" ry="12"/><ellipse cx="231" cy="195" rx="24" ry="26"/></g>
+          <g fill="#4b2a35"><circle cx="219" cy="134" r="4"/><circle cx="243" cy="134" r="4"/><ellipse cx="231" cy="146" rx="5" ry="4"/></g>
+          <path d="M223 152q8 7 16 0" fill="none" stroke="#4b2a35" stroke-width="2.5" stroke-linecap="round"/>
+          <g fill="#d1137c"><path d="M231 110l-24-12v24z"/><path d="M231 110l24-12v24z"/><circle cx="231" cy="110" r="6"/></g>
+          <path d="M155 175q22-14 42-6" fill="none" stroke="#e9b88c" stroke-width="12" stroke-linecap="round"/>
+          <path d="M190 168l-3-34" stroke="#5f9a5f" stroke-width="4"/>
+          <g fill="#ff5fae"><circle cx="187" cy="120" r="9"/><circle cx="199" cy="127" r="9"/><circle cx="175" cy="127" r="9"/><circle cx="181" cy="137" r="9"/><circle cx="194" cy="137" r="9"/></g><circle cx="187" cy="129" r="6" fill="#ffd966"/>
+        </svg>
+        <p>A flower for my little angel 🌸</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="center"><h2>Du'as for you</h2><p>The most precious gift I can give you.</p></div>
+    <div class="duas">
+      <div class="dua">
+        <span class="tag">For your heart and your days</span>
+        <div class="ar" dir="rtl" lang="ar">اللَّهُمَّ بَارِكْ لِأُخْتِي الصَّغِيرَةِ فِي صِحَّتِهَا وَوَقْتِهَا وَجُهْدِهَا، وَاجْعَلْ قَلْبَهَا مُطْمَئِنًّا، وَاهْدِهَا إِلَى مَا فِيهِ خَيْرُهَا فِي الدُّنْيَا وَالْآخِرَةِ، وَاحْفَظْهَا مِنْ كُلِّ سُوءٍ، وَارْزُقْهَا صُحْبَةً صَالِحَةً</div>
+        <p>“O Allah, bless my little sister with sound health, a peaceful heart, and barakah in her time and efforts. Guide her steps toward what is best for her in this life and the next, protect her from every harm, and surround her with good company.”</p>
+      </div>
+      <div class="dua">
+        <span class="tag">For your protection and success</span>
+        <div class="ar" dir="rtl" lang="ar">اللَّهُمَّ احْفَظْهَا بِحِفْظِكَ، وَارْزُقْهَا الصِّحَّةَ وَالْعَافِيَةَ، وَوَفِّقْهَا لِمَا تُحِبُّ وَتَرْضَى</div>
+        <div class="tr">Allahummah-fadhha bihifdhika, warzuqhas-sihhata wal-'afiyah, wa waffiqha lima tuhibbu wa tarda.</div>
+        <p>“O Allah, protect her with Your protection, grant her health and well-being, and grant her success in what You love and are pleased with.”</p>
+      </div>
+      <div class="dua">
+        <span class="tag">Stay on Deen</span>
+        <div class="ar" dir="rtl" lang="ar">رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً ۚ إِنَّكَ أَنْتَ الْوَهَّابُ</div>
+        <p>“Our Lord, do not let our hearts deviate after You have guided us, and grant us mercy from Yourself. Indeed, You are the Giver.” (Qur'an 3:8)</p>
+        <p><strong>Ameen.</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="final reveal">
+    <div class="bn" style="font-size:1.9rem">ভালোবাসি, আমার ছোট্ট পরী 💗</div>
+    <h2>Happy Birthday, Babuuu Pakhiiii!</h2>
+    <p>Remember your promise: you never have to face anything alone. Your big brother is always right here.</p>
+    <p class="sign" style="text-align:center;margin-top:0">Your Brother</p>
+    <button class="btn alt" id="againBtn">Open it again ✨</button>
+  </section>
+</main>
+<footer>Made with love, du'a, and lots of sparkles.</footer>
+
+<script>
+(()=>{
+'use strict';
+const $=s=>document.querySelector(s),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const experience=$('#experience'),welcome=$('#welcome');
+function toast(m){const el=$('#toast');el.textContent=m;clearTimeout(toast.t);toast.t=setTimeout(()=>el.textContent='',4500)}
+
+/* Floating hearts and stars on the welcome screen */
+['♥','✦','♡','★','✿','♥','✦','♡'].forEach((g,i)=>{const s=document.createElement('span');s.className='float';s.textContent=g;s.style.left=(6+i*12+Math.random()*6)+'%';s.style.top=(8+Math.random()*80)+'%';s.style.fontSize=(1.2+Math.random()*1.6)+'rem';s.style.animationDelay=Math.random()*3+'s';s.setAttribute('aria-hidden','true');welcome.appendChild(s)});
+
+/* Confetti when the surprise opens */
+const cv=$('#confetti'),cx=cv.getContext('2d');let P=[],run=false;
+function fit(){cv.width=innerWidth;cv.height=innerHeight}fit();addEventListener('resize',fit);
+function tick(){cx.clearRect(0,0,cv.width,cv.height);P=P.filter(p=>p.l>0&&p.y<innerHeight+40);P.forEach(p=>{p.vy+=.35;p.vx*=.99;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;p.l-=.004;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.globalAlpha=Math.max(p.l,0);cx.fillStyle=p.c;cx.font=p.s+'px sans-serif';cx.fillText(p.g,0,0);cx.restore()});if(P.length)requestAnimationFrame(tick);else run=false}
+function burst(){if(still)return;const cols=['#ff4fa3','#ff8fc8','#c9a3ff','#ffc93c','#ffffff'],g=['♥','✦','★','✿'];for(let i=0;i<120;i++)P.push({x:innerWidth/2,y:innerHeight*.55,vx:(Math.random()-.5)*15,vy:-Math.random()*16-4,s:12+Math.random()*18,c:cols[i%5],g:g[i%4],r:Math.random()*6,vr:(Math.random()-.5)*.3,l:1});if(!run){run=true;tick()}}
+
+/* Gentle fade-in as sections come into view */
+const io='IntersectionObserver'in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.1}):null;
+function watch(){document.querySelectorAll('.reveal').forEach(e=>io?io.observe(e):e.classList.add('visible'))}
+
+$('#openBtn').addEventListener('click',()=>{welcome.classList.add('hidden');experience.classList.remove('hidden');window.scrollTo(0,0);watch();burst();toast('শুভ জন্মদিন, Babuuu Pakhiiii! 🎀')});
+$('#againBtn').addEventListener('click',()=>{experience.classList.add('hidden');welcome.classList.remove('hidden');document.querySelectorAll('.reveal').forEach(e=>e.classList.remove('visible'));window.scrollTo({top:0,behavior:'smooth'})});
+
+/* Soft music-box tune, starts only when the music button is tapped */
+let AC=null,tm=null,on=false,k=0;const M=[72,76,79,84,79,76,74,77,81,77,74,72,67,71,74,79,74,71,69,72,76,72,69,67];
+function note(m,t){const o=AC.createOscillator(),g=AC.createGain();o.type='sine';o.frequency.value=440*Math.pow(2,(m-69)/12);g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(.12,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+1.3);o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+1.4)}
+$('#music').addEventListener('click',async function(){try{if(!on){const C=window.AudioContext||window.webkitAudioContext;if(!C)throw 0;if(!AC)AC=new C();if(AC.state==='suspended')await AC.resume();on=true;tm=setInterval(()=>note(M[k++%M.length],AC.currentTime),520);this.textContent='♫ Pause music'}else{on=false;clearInterval(tm);this.textContent='♫ Play music'}}catch(e){toast('Music is not available on this browser');this.textContent='♫ Music unavailable'}});
+})();
+</script>
+</body>
+</html>
